@@ -1,0 +1,284 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <title>Vinaya | Data Analyst Portfolio</title> -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Vinaya</a>
+
+            <ul class="nav-links">
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="profile">
+                <div class="circle"></div>
+                <img src="profile.jpg" alt="Vinaya's Profile Photo" class="profile-img">
+            </div>
+
+            <div class="hero-content">
+                <!-- <p class="eyebrow">VINAYA / DATA ANALYST</p> -->
+                <h1>My<br>Portfolio</h1>
+
+                <p class="intro">
+                    I turn raw data into meaningful insights through data analysis and interactive dashboards. Skilled in SQL, Python, Power BI, and Excel, with a focus on exploring datasets, identifying patterns, and presenting insights that support better decision-making.
+
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-outline">About Me</a>
+                    <a href="#projects" class="btn btn-light">See My Projects</a>
+                </div>
+            </div>
+        </section>
+
+        
+<section  id="about" class="about-skills">
+
+    <div class="about-content">
+        <h2>About me</h2>
+
+        <p>
+            I have a background in software development and accounting,
+            along with training in Data Analytics. I enjoy exploring data,
+            finding meaningful insights and presenting them through
+            interactive dashboards.
+            I build reports using Power BI and work with SQL, Python
+            and Excel.
+        </p>
+
+        <a href="#projects" class="about-btn">My projects</a>
+    </div>
+
+    <div id="skills" class="skills-content">
+        <h2>Skills</h2>
+
+
+<div class="skills-grid">
+
+    <div class="skill-card">
+        <h3>Power BI</h3>
+
+        <hr>
+
+        <p> dashboards and reports.</p>
+    </div>
+
+    <div class="skill-card">
+        <h3>MySQL</h3>
+        <hr>
+        <p>queries, joins, subqueries and data aggregation.</p>
+    </div>
+
+    <div class="skill-card">
+        <h3>Python</h3>
+        <hr>
+        <p>Data cleaning and Exploratory Data Analysis.</p>
+    </div>
+
+    <div class="skill-card">
+        <h3>Excel</h3>
+        <hr>
+        <p>Formulas and Pivot Tables.</p>
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+
+       
+
+
+
+
+
+<section id="projects" class="projects section">
+
+<div class="projects-header">
+    <div>
+        <h2>Projects</h2>
+        <p>Swipe or use the arrows to browse my work.</p>
+    </div>
+
+  <div class="project-arrows">
+    <button onclick="showProjects(false)">⟵</button>
+    <button onclick="showProjects(true)">⟶</button>
+</div>
+</div>
+
+    <div class="project-grid">
+
+        <!-- Project 1 -->
+        <div class="project-card">
+
+            <div class="project-image">
+                <img src="./neonatal1.png" alt="Neonatal Dashboard">
+            </div>
+
+            <h3>Neonatal Healthcare Analytics</h3>
+
+            <a href="https://github.com/VinaGit-2705D/Neonatal-Healthcare-Analytics-Dashboard" target="_blank">
+                Healthcare
+            </a>
+
+            <p>
+               An analysis of neonatal health data, focusing on newborn health conditions, APGAR scores, oxygen levels, and daily health trends to identify at-risk babies and monitor overall health status. Identifies newborns who may require closer monitoring and timely medical attention.</p>
+               
+            <p>
+                Power BI, SQL
+            </p>
+
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card">
+
+            <div class="project-image">
+                <img src="./churn.png">
+            </div>
+
+            <h3>Customer Churn Analysis</h3>
+
+            <a href="https://github.com/VinaGit-2705D/E-Commerce-Customer-Churn-Analysis" target="_blank">
+                E-commerce
+            </a>
+
+            <p>
+               An analysis of customer churn patterns, retention rates, and customer behavior to identify key factors influencing customer loss and understand overall customer retention trends. Identifies customer segments with higher churn rates and highlights opportunities to improve customer retention.
+            </p>
+            <p>Microsoft Excel</p>
+
+        </div>
+
+        <!-- Project 3 -->
+<div class="project-card">
+
+    <div class="project-image project-placeholder">
+        <div class="sql-placeholder">
+            <span>
+    <img src="sql_logo.png" alt="SQL Logo">
+</span>
+            <h3>SQL PROJECT</h3>
+            
+        </div>
+    </div>
+
+    <h3>University Enrollment Funnel Intelligence</h3>
+
+    <a href="https://github.com/VinaGit-2705D/University-Enrollment-Funnel-Intelligence" target="_blank">
+        Education
+    </a>
+
+    <p>
+       Analysis of university admission data, including enrollment trends, admission outcomes, and scholarship distribution. Examines application patterns and entrance exam performance to understand the admission process.
+    </p>
+
+    <p>SQL</p>
+</div>
+
+        <!-- Project 4 -->
+        <div class="project-card">
+
+       <div class="project-image sales-placeholder">
+    <img src="sale.png" alt="Pharmaceutical Sales">
+</div>
+
+            <h3>Pharmaceutical Sales Analysis</h3>
+
+            <a href="https://github.com/VinaGit-2705D/Pharmaceutical-Sales-Demand-Analysis" target="_blank">
+                Sale
+            </a>
+
+            <p>
+              An exploratory data analysis of pharmaceutical sales data to understand sales performance, product demand, and revenue trends. Identifies top-performing products and monthly sales patterns to support better business decisions.
+            </p>
+            <p>Python, EDA</p>
+        </div>
+
+    </div>
+    <script>
+        function showProjects(next) {
+            const grid = document.querySelector('.project-grid');
+
+    if (next) {
+        const lastCard = grid.querySelectorAll('.project-card')[3];
+
+        grid.scrollTo({
+            left: lastCard.offsetLeft,
+            behavior: 'smooth'
+        });
+    } else {
+        grid.scrollTo({
+            left: 0,
+            behavior: 'smooth'
+        });
+    }
+}
+</script>
+<script>
+function showProjects(next) {
+    const grid = document.querySelector('.project-grid');
+
+    if (next) {
+        grid.scrollTo({
+            left: grid.scrollWidth - grid.clientWidth,
+            behavior: 'smooth'
+        });
+    } else {
+        grid.scrollTo({
+            left: 0,
+            behavior: 'smooth'
+        });
+    }
+}
+</script>
+<div class="show-all-projects">
+    <a href="all_projects.html" class="show-projects-btn">
+        Show All Projects 
+    </a>
+</div>
+</section>
+
+        <section id="contact" class="contact section">
+            <h2>Let's Connect.</h2>
+            <p>I'm open to entry-level Data Analyst opportunities.</p>
+
+            <div class="contact-links">
+                <a href="https://mail.google.com/mail/?view=cm&fs=1&to=vinaya.davis05@gmail.com"
+                   target="_blank" class="contact-btn">
+                    Email Me 
+                </a>
+
+                <a href="https://www.linkedin.com/in/vinaya-davis-v2705/"
+                   target="_blank" class="contact-btn">
+                    LinkedIn 
+                </a>
+
+                <a href="https://github.com/VinaGit-2705D"
+                   target="_blank" class="contact-btn">
+                    GitHub 
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Vinaya | Data Analyst Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
