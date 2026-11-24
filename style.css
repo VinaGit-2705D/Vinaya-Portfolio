@@ -682,3 +682,8 @@ html {
     scroll-behavior: smooth;
     scroll-padding-top: 80px;
 }
+footer {
+    text-align: center;
+    padding: 20px;
+    border: none;
+}
