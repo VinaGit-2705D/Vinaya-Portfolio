@@ -6,7 +6,7 @@ Welcome to my portfolio! Here you will find my data analytics projects, technica
 
 ---
 
-## 🛠️ Skills
+##  Skills
 
 - **Programming & Querying:** Python, SQL (MySQL)
 - **BI & Visualization:** Power BI, Microsoft Excel
@@ -15,7 +15,7 @@ Welcome to my portfolio! Here you will find my data analytics projects, technica
 
 ---
 
-## 📂 Projects
+##  Projects
 
 - **Neonatal Healthcare Analytics:** Developed an interactive Power BI dashboard to monitor neonatal health indicators, APGAR scores, oxygen levels, and at-risk cases.
 
