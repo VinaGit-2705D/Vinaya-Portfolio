@@ -31,7 +31,7 @@
 
             <div class="hero-content">
                 <!-- <p class="eyebrow">VINAYA / DATA ANALYST</p> -->
-                <h1>My<br>Portfolio</h1>
+                <h1>My Portfolio</h1>
 
                 <p class="intro">
                     I turn raw data into meaningful insights through data analysis and interactive dashboards. Skilled in SQL, Python, Power BI, and Excel, with a focus on exploring datasets, identifying patterns, and presenting insights that support better decision-making.
@@ -50,12 +50,7 @@
         <h2>About me</h2>
 
         <p>
-            I have a background in software development and accounting,
-            along with training in Data Analytics. I enjoy exploring data,
-            finding meaningful insights and presenting them through
-            interactive dashboards.
-            I build reports using Power BI and work with SQL, Python
-            and Excel.
+            With a background in software development and accounting, I combine technical problem-solving skills with an understanding of business processes in data analytics. I use SQL, Python, Power BI, and Excel to clean and analyze data, uncover trends, and build clear reports and interactive dashboards that help teams make confident decisions.
         </p>
 
         <a href="#projects" class="about-btn">My projects</a>
@@ -124,9 +119,14 @@
         <!-- Project 1 -->
         <div class="project-card">
 
-            <div class="project-image">
-                <img src="./neonatal1.png" alt="Neonatal Dashboard">
+            <div class="project-image neonatal-image">
+                <img src="./neonatal_round.png" alt="Neonatal Dashboard">
             </div>
+            <!-- <div class="project-image neonatal-image">
+   <div class="project-image neonatal-image">
+    <img src="./neonatal1.png" alt="Neonatal Dashboard">
+</div>
+</div> -->
 
             <h3>Neonatal Healthcare Analytics</h3>
 
@@ -146,7 +146,7 @@
         <!-- Project 2 -->
         <div class="project-card">
 
-            <div class="project-image">
+            <div class="project-image churn-image">
                 <img src="./churn.png">
             </div>
 
@@ -166,7 +166,7 @@
         <!-- Project 3 -->
 <div class="project-card">
 
-    <div class="project-image project-placeholder">
+    <div class="project-image university-image project-placeholder">
         <div class="sql-placeholder">
             <span>
     <img src="sql_logo.png" alt="SQL Logo">
@@ -192,11 +192,11 @@
         <!-- Project 4 -->
         <div class="project-card">
 
-       <div class="project-image sales-placeholder">
+       <div class="project-image pharma-image sales-placeholder">
     <img src="sale.png" alt="Pharmaceutical Sales">
 </div>
 
-            <h3>Pharmaceutical Sales Analysis</h3>
+            <h3>Pharmaceutical Sales & Demand Analysis</h3>
 
             <a href="https://github.com/VinaGit-2705D/Pharmaceutical-Sales-Demand-Analysis" target="_blank">
                 Sale
@@ -209,7 +209,7 @@
         </div>
 
     </div>
-    <script>
+    <!-- <script>
         function showProjects(next) {
             const grid = document.querySelector('.project-grid');
 
@@ -227,8 +227,8 @@
         });
     }
 }
-</script>
-<script>
+</script> -->
+<!-- <script>
 function showProjects(next) {
     const grid = document.querySelector('.project-grid');
 
@@ -244,7 +244,22 @@ function showProjects(next) {
         });
     }
 }
+</script> -->
+
+<script>
+    function showProjects(next) {
+        const grid = document.querySelector('.project-grid');
+        const cards = grid.querySelectorAll('.project-card');
+
+        const target = next ? cards[2] : cards[0];
+
+        grid.scrollTo({
+            left: target.offsetLeft - cards[0].offsetLeft,
+            behavior: 'smooth'
+        });
+    }
 </script>
+
 <div class="show-all-projects">
     <a href="all_projects.html" class="show-projects-btn">
         Show All Projects 
