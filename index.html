@@ -246,7 +246,7 @@ function showProjects(next) {
 }
 </script> -->
 
-<script>
+<!-- <script>
     function showProjects(next) {
         const grid = document.querySelector('.project-grid');
         const cards = grid.querySelectorAll('.project-card');
@@ -258,8 +258,40 @@ function showProjects(next) {
             behavior: 'smooth'
         });
     }
-</script>
+</script> -->
+<script>
+function showProjects(next) {
+    const grid = document.querySelector('.project-grid');
+    const cards = Array.from(grid.querySelectorAll('.project-card'));
 
+    const positions = cards.map(card =>
+        card.offsetLeft - cards[0].offsetLeft
+    );
+
+    let currentIndex = 0;
+
+    positions.forEach((position, index) => {
+        if (Math.abs(position - grid.scrollLeft) <
+            Math.abs(positions[currentIndex] - grid.scrollLeft)) {
+            currentIndex = index;
+        }
+    });
+
+    const step = window.innerWidth <= 600 ? 1 : 2;
+
+    const targetIndex = Math.max(
+        0,
+        Math.min(cards.length - 1,
+            currentIndex + (next ? step : -step))
+    );
+
+    grid.scrollTo({
+        left: positions[targetIndex],
+        behavior: 'smooth'
+    });
+}
+
+</script>
 <div class="show-all-projects">
     <a href="all_projects.html" class="show-projects-btn">
         Show All Projects 

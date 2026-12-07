@@ -870,7 +870,7 @@ footer {
     object-position: center;
     display: block;
 } */
-.pharma-image {
+/* .pharma-image {
     width: 60% !important;
     height: 200px !important;
     padding: 8px !important;
@@ -882,4 +882,200 @@ footer {
     height: 100% !important;
     object-fit: fill !important;
     display: block;
+} */
+ /* -----------------------------------pharma----------------------------------------- */
+
+/* ===== MOBILE PROJECT SECTION FIX ===== */
+
+@media (max-width: 600px) {
+
+    .project-grid {
+        gap: 25px;
+    }
+
+    .project-card {
+        flex: 0 0 100% !important;
+        width: 100%;
+        min-width: 0;
+    }
+
+    .project-card:nth-child(4) {
+        flex: 0 0 100% !important;
+    }
+
+    .project-image,
+    .neonatal-image,
+    .churn-image,
+    .university-image,
+    .pharma-image {
+        width: 100% !important;
+        height: 210px !important;
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    .project-image img,
+    .neonatal-image img,
+    .churn-image img,
+    .university-image img,
+    .pharma-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain !important;
+    }
+
+    .project-card h3,
+    .project-card p {
+        max-width: 100% !important;
+        overflow-wrap: normal;
+    }
+
+}
+
+@media (max-width: 600px) {
+    .project-grid {
+        scroll-snap-type: x mandatory;
+    }
+
+    .project-card {
+        scroll-snap-align: start;
+    }
+}
+
+/* MOBILE FIX - CHURN AND PHARMA IMAGES */
+
+/* @media screen and (max-width: 600px) {
+
+    .churn-image,
+    .pharma-image {
+        width: 100% !important;
+        height: auto !important;
+        min-height: 0 !important;
+        padding: 5px !important;
+        box-sizing: border-box !important;
+        overflow: hidden;
+    }
+
+    .churn-image img,
+    .pharma-image img {
+        display: block;
+        width: 100% !important;
+        height: auto !important;
+        max-width: 100% !important;
+        object-fit: contain !important;
+        object-position: center !important;
+    }
+} */
+
+@media screen and (max-width: 600px) {
+    .churn-image {
+        padding: 5px !important;
+        height: auto !important;
+        aspect-ratio: auto !important;
+    }
+
+    .churn-image img {
+        width: 100% !important;
+        height: auto !important;
+        display: block;
+        object-fit: contain !important;
+    }
+}
+
+/* Pharmaceutical Image - Mobile Fix */
+
+
+
+@media (max-width: 600px) {
+
+    .project-card:nth-child(4) .project-image.pharma-image {
+        width: 100% !important;
+        height: 210px !important;
+        padding: 5px !important;
+        box-sizing: border-box;
+        overflow: hidden !important;
+        border-radius: 18px !important;
+    }
+
+    .project-card:nth-child(4) .project-image.pharma-image img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+        display: block;
+        border-radius: 12px !important;
+    }
+}
+
+/* MOBILE HERO CONTENT SPACING */
+
+@media (max-width: 600px) {
+
+    .hero-content {
+        width: 100%;
+        max-width: 100%;
+        padding-left: 7%;
+        padding-right: 7%;
+        text-align: left;
+    }
+
+    .hero h1 {
+        font-size: 48px;
+        line-height: 1.2;
+        white-space: normal;
+        margin-bottom: 25px;
+    }
+
+    .eyebrow {
+        margin-bottom: 20px;
+    }
+
+    .intro {
+        font-size: 14px;
+        line-height: 1.9;
+        text-align: left;
+    }
+
+    .hero-buttons {
+        justify-content: flex-start;
+        margin-top: 28px;
+        gap: 15px;
+    }
+}
+@media (max-width: 600px) {
+    .neonatal-image {
+        height: 180px !important;
+        padding: 2px !important;
+        margin-top: 0 !important;
+        margin-bottom: 12px !important;
+    }
+}
+@media (min-width: 601px) {
+    .project-card:nth-child(4) .project-image.pharma-image {
+        width: 70% !important;
+        height: 200px !important;
+        max-width: 70% !important;
+    }
+
+    .project-card:nth-child(4) .project-image.pharma-image img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+    }
+}
+@media (min-width: 601px) {
+    .project-card:nth-child(4) .project-image.pharma-image {
+        width: 65% !important;
+        height: 200px !important;
+        max-width: 65% !important;
+    }
+}
+@media (min-width: 601px) {
+    .project-card:nth-child(4) .project-image.pharma-image img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+        object-position: center !important;
+        display: block;
+    }
 }
