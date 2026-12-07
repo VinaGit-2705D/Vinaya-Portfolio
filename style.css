@@ -1079,3 +1079,19 @@ footer {
         display: block;
     }
 }
+@media (max-width: 600px) {
+    .project-card:first-child .project-image,
+    .project-card:first-child .neonatal-image {
+        width: 100% !important;
+        height: 210px !important;
+        max-width: 100% !important;
+        box-sizing: border-box;
+    }
+
+    .project-card:first-child .project-image img,
+    .project-card:first-child .neonatal-image img {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+}
