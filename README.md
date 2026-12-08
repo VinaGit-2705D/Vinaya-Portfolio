@@ -2,7 +2,7 @@
 
 Welcome to my portfolio! Here you will find my data analytics projects, technical skills, and professional background. I focus on transforming raw data into meaningful insights through data analysis, visualization, and interactive dashboards.
 
-🌐 **Live Website:** [My Portfolio](https://frolicking-biscotti-15ff94.netlify.app/)
+🌐 **Live Website:** [My Portfolio](https://bit.ly/vinaya-davis-portfolio)
 
 ---
 
