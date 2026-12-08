@@ -86,7 +86,7 @@ body {
     left: 20px;
     border: 2px solid #c6c6c6;
 } */
-.profile-img {
+/* .profile-img {
     width: 340px;
     height: 340px;
     object-fit: cover;
@@ -96,7 +96,23 @@ body {
     top: 20px;
     left: 20px;
     border: 2px solid #c6c6c6;
+} */
+
+.profile-img {
+    width: 340px;
+    height: 340px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    border: 2px solid #c6c6c6;
+    background-color: #ffffff; /* Blends with your photo background */
+    padding-top: 15px;         /* Creates space above your head */
+    box-sizing: border-box;    /* Keeps the circle at 340px total */
 }
+
 /* HERO TEXT */
 .hero-content {
     max-width: 570px;
